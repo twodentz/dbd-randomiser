@@ -748,4 +748,14 @@ const survivors = [
     licensed: true,
     license: "NieR: Automata"
   },
+  {
+    id: "siennaShaw",
+    name: "Sienna Shaw",
+    image: "images/survivors/siennaShaw.png",
+    chapter: "CHAPTER 42: Terrifier",
+    bio: "Sienna Shaw is a resilient survivor, forged into a fighter by brutal acts of sadistic evil. Her personal perks, Valkyrie's Rage, Shared Trauma, and Best Gift Ever, give her an edge in encounters, turn pain into protection, and provide additional benefits for every unique item.",
+    legendary: false,
+    licensed: true,
+    license: "Terrifier"
+  },
 ];

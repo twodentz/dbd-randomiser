@@ -732,4 +732,14 @@ const killers = [
     licensed: true,
     license: "Alien"
   },
+  {
+    id: "theTerrifier",
+    name: "The Terrifier",
+    image: "images/killers/theTerrifier.png",
+    chapter: "CHAPTER 42: Terrifier",
+    bio: "The Terrifier is a sadist who has many creative ways to torture his victims. His personal perks, Laughingstock, Kill Spree, and Funny Business weaken Survivors as Generators are repaired, add the ability to kill Survivors in the late game, and introduce an element of surprise when damaging Generators.",
+    legendary: false,
+    licensed: true,
+    license: "Terrifier"
+  },
 ];

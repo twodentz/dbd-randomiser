@@ -1334,4 +1334,46 @@ const killerPerks = [
     
     This perk has a cool-down of 55/50/45 seconds after damaging a Generator.`,
   },
+  {
+    id: "laughingstock",
+    name: "Laughingstock",
+    image: "images/perks/killer/laughingstock.png",
+    owner: "The Terrifier",
+    description: `Survivors within 12 metres of a completed Generator suffer from:
+
+    • Exhausted and Oblivious Status Effects
+    
+    These effects linger for 3/4/5 seconds.
+    You also see auras of completed Generators.`,
+    licensed: true,
+    license: "Terrifier"
+  },
+  {
+    id: "killSpree",
+    name: "Kill Spree",
+    image: "images/perks/killer/killSpree.png",
+    owner: "The Terrifier",
+    description: `When all Survivors have reached the second Hook Stage and all Generators have been completed, you can kill Survivors.
+    
+    While killing a Survivor, Exit Gate Switches are blocked by The Entity and for 12/18/20 seconds after.`,
+    licensed: true,
+    license: "Terrifier"
+  },
+  {
+    id: "funnyBusiness",
+    name: "Funny Business",
+    image: "images/perks/killer/funnyBusiness.png",
+    owner: "The Terrifier",
+    description: `Damaging a Generator grants +10 % Haste Status Effect for 10 seconds and triggers one random effect:
+
+    • Retain the Haste effect for 5 seconds longer.
+    • Get stunned for 2 seconds.
+    • Block the Generator for 30 seconds.
+    • The Generator spews out confetti! But nothing actually happens.
+    
+    The same effect cannot happen twice in a row
+    This perk then goes on a 60/50/40 seconds cool-down.`,
+    licensed: true,
+    license: "Terrifier"
+  },
 ];

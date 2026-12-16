@@ -2417,4 +2417,45 @@ const survivorPerks = [
     
     Only one Totem can be blessed by your Boon Perks at a time and all of their effects are active on the same Boon Totem.`
   },
+  {
+    id: "valkyriesRage",
+    name: "Valkyrie's Rage",
+    image: "images/perks/survivor/valkyriesRage.png",
+    owner: "Sienna Shaw",
+    description: `Valkyrie's Rage activates after being chased for 40/35/30 seconds:
+
+    • The next time you Pallet-stun the Killer, they are stunned for +75 % longer.
+    Valkyrie's Rage then deactivates.`,
+    licensed: true,
+    license: "Terrifier"
+  },
+  {
+    id: "sharedTrauma",
+    name: "Shared Trauma",
+    image: "images/perks/survivor/sharedTrauma.png",
+    owner: "Sienna Shaw",
+    description: `Taking a protection hit causes you and all Survivors within 12 metres to recover from Exhausted Status Effect while running for 30/35/40 seconds.
+    
+    You also see auras of Survivors suffering from Exhausted Status Effect within 32 metres.`,
+    licensed: true,
+    license: "Terrifier"
+  },
+  {
+    id: "bestGiftEver",
+    name: "Best Gift Ever",
+    image: "images/perks/survivor/bestGiftEver.png",
+    owner: "Sienna Shaw",
+    description: `Best Gift Ever starts the Trial with 4/5/6 Tokens:
+    
+    The first time you drop an Item of each type, spend 1 Token to cause the dropped item to be consumed by The Entity, and benefit from an effect based on the Item for the remainder of the Trial:
+
+    • Flashlights: Pallet-stunning the Killer also causes them to be blinded for 2 seconds.
+    • Fog Vials: fast-vaulting causes your Scratch Marks to disappear +50 % faster for 5 seconds.
+    • Keys: you can rummage each Chest +1 additional time.
+    • Maps: you see any auras that last for a duration, for +1 second longer.
+    • Med-Kits: healing a Survivor causes you to gain healing progress at 25 % speed.
+    • Toolboxes: you see auras of the 3 Generators that are closest together.`,
+    licensed: true,
+    license: "Terrifier"
+  },
 ];
